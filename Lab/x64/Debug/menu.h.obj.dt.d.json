@@ -1,0 +1,12 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\пользователь\\source\\repos\\lab\\lab\\menu.h",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\users\\пользователь\\source\\repos\\lab\\lab\\darray.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
